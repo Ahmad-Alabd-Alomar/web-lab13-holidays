@@ -8,7 +8,7 @@ class HolidaysTest extends TestCase
     {
         $raw = [['date' => '2027-01-01', 'name' => "New Year's Day", 'countryCode' => 'BA']];
         $this->assertSame(
-            [['date' => '2027-01-01', 'name' => "New Year's Day"]],
+            [['date' => '2027-01-01', 'name' => "WRONG VALUE"]],
             Holidays::summarize($raw)
         );
     }
