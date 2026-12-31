@@ -2,7 +2,7 @@
 
 # Public Holidays
 
-**Live:** [PASTE_YOUR_RAILWAY_OR_RENDER_URL_HERE]
+**Live:** https://web-lab13-holidays-production-6108ff3c.up.railway.app
 
 A small PHP app that shows public holidays by country and year. The frontend calls my backend endpoint (`api/holidays.php`), which fetches data from the public [Nager.Date API](https://date.nager.at/api/v3/PublicHolidays/{year}/{countryCode}).
 
